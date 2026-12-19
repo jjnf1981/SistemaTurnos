@@ -21,7 +21,7 @@ namespace SistemaTurnosClinica
         {
             if (contador >= 50)
             {
-                Console.WriteLine("No hay espacio para más turnos.");
+                Console.WriteLine("\nNo hay espacio para más turnos.\n");
                 return;
             }
 
